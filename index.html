@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Resume Reviewer</title>
+</head>
+<body>
+    <header>
+        <h1>Resume Reviewer</h1>
+    </header>
+    
+    <main>
+
+    <form id="resume-form" method="POST" action="/submit-resume" enctype="multipart/form-data">
+        <div class="input-container">
+            <div class="job-description-container">
+                <label for="jobDesc">Job Description:</label>
+                <textarea id="jobDesc" name="jobDesc" rows="5" cols="40" 
+                placeholder="Enter job description here..."></textarea><br>
+            </div>
+
+            <div class="file-upload-container">
+                <label for="fileUpload">Resume Upload</label>
+                <input id="fileUpload" name="fileUpload" type="file">
+            </div>
+            
+            <div class="submit-button-container">
+                <input id="submitButton" type="submit" value="Submit">
+            </div>
+
+        </div>        
+    </form>
+
+    <!-- Section for displaying results from the API -->
+    <section id="results-section" class="hidden">
+        <h2>Analysis</h2>
+        <div id="review-output">
+            <!-- Content will be injected here by JavaScript -->
+        </div>
+    </section>
+
+    </main>
+</body>
+</html>
